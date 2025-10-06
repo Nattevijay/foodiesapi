@@ -1,0 +1,9 @@
+.register-container {
+  background-image: url("https://images.pexels.com/photos/1037992/pexels-photo-1037992.jpeg");
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  background-repeat: no-repeat;
+  align-items: center;
+  justify-content: center;
+}
